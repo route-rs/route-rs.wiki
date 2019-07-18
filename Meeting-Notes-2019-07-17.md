@@ -54,7 +54,6 @@ POC needs:
 
 ## Current Tasks
 
-- Investigate the relationship between `mio` and `tokio::reactor` so we can user defined polling events. (Already handled through `Task.notify`)
 - Expand the `AsyncElement` implementation to support multiple outputs. This would include building functions with some way to map Enum outputs to their respective `AsyncElementProvider`s (see PR 3).
 - Create simple macros to define `ElementLink`s and `AsyncElementLink`s based on simpler expressions.
 - Create a test suite of dummy router configurations, and test utilities to generate different kinds of input, and verify that all packets were transformed correctly and sent to egress.
